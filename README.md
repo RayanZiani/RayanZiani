@@ -1,9 +1,10 @@
 <div align="center">
 
-# Rayan Ziani
-**Sometimes a Developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Rayan%20Ziani&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Rust%20internals%20%E2%86%92%20web%20interfaces%20%E2%80%94%20and%20everything%20in%20between&descAlignY=58&descSize=18" alt="banner"/>
 
-*From Rust system internals to web interfaces with everything in between.*
+<a href="https://rayanziani.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=620&lines=Full-Stack+%26+AI+Engineer;Systems+programming+%7C+Rust+%26+Go;Reverse+engineering+%26+security;Building+products%2C+not+just+code" alt="typing"/>
+</a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rayanziani.com-000000?style=for-the-badge&logo=safari&logoColor=white)](https://rayanziani.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rayan_Ziani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rayan-ziani)
@@ -13,84 +14,90 @@
 
 ---
 
-## ⚡ Stack
+## About
 
-<div align="center">
-
-#### Frontend
-[![](https://skillicons.dev/icons?i=js,react,nextjs,ts,threejs,vercel,vue,vite,scss,css,dart,electron,tailwind,flutter&theme=dark)](https://rayanziani.com)
-
-#### Backend
-[![](https://skillicons.dev/icons?i=python,fastapi,flask,cs,dotnet,cpp,rust,go,express,firebase&theme=dark)](https://rayanziani.com)
-
-#### AI / Data
-[![](https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv,anaconda,grafana,selenium,kafka&theme=dark)](https://rayanziani.com)
-
-#### Infra & Tools
-[![](https://skillicons.dev/icons?i=docker,kubernetes,terraform,mongodb,postgres,mysql,redis,terraform,supabase,linux,bash,gitlab,git,github,githubactions,nginx,npm,pnpm&theme=dark)](https://rayanziani.com)
-
-#### IDEs
-[![](https://skillicons.dev/icons?i=vscode,rider,clion,pycharm,androidstudio&theme=dark)](https://rayanziani.com)
-
-#### Security & Reverse Engineering
-[![](https://skillicons.dev/icons?i=kali&theme=dark)](https://rayanziani.com)
-![IDA Pro](https://img.shields.io/badge/-x64dbg-4B4B4B?style=for-the-badge&logo=x64dbg&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-#### Hardware & FPGA
-[![](https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark)](https://rayanziani.com)
-![Vivado](https://img.shields.io/badge/-Vivado%20Xilinx-E01F27?style=for-the-badge&logo=xilinx&logoColor=white)
-
-#### Creative Suite
-[![](https://skillicons.dev/icons?i=ae,pr,ps,ai,figma,blender&theme=dark)](https://rayanziani.com)
-
-</div>
+Master's in **AI & Full-Stack Development**, **7+ years** of coding. I like going deep (Rust, Go, reverse engineering, FPGA) and shipping polished interfaces on top.
 
 ---
 
-## 🛠 What I'm currently building
+## Currently building
 
-```
-Ludario  →  Large-scale video game collection platform
-            Microservices · FastAPI · Go · Next.js · Redis · Advanced data scraping
-PeerStars  →  Peer-to-peer review exchange marketplace with token economy
-              Tokenomics · Spread-based pricing · React · Node.js
-PhasmaVPN  →  VPN infrastructure with obfuscation, kill switch with a no-account and no-history-logs policy
-              Go · WireGuard · Tauri · Expo · Astro
-```
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Ludario
+
+Large-scale video game collection platform.
+
+![](https://skillicons.dev/icons?i=fastapi,go,nextjs,redis&theme=dark)
+
+Microservices · advanced data scraping
+
+</td>
+<td width="33%" valign="top">
+
+### PeerStars
+
+Peer-to-peer review exchange marketplace with a token economy.
+
+![](https://skillicons.dev/icons?i=react,nodejs&theme=dark)
+
+Tokenomics · spread-based pricing
+
+</td>
+<td width="33%" valign="top">
+
+### PhasmaVPN
+
+VPN with obfuscation and kill switch. No account, no logs.
+
+![](https://skillicons.dev/icons?i=go,tauri,astro&theme=dark) ![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+WireGuard · cross-platform clients
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 Stats
+## Stack
 
 <div align="center">
 
-<a href="https://github.com/RayanZiani">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RayanZiani&theme=transparent&hide_border=true" alt="GitHub Summary"/>
-</a>
+| | |
+|---|---|
+| **Frontend** | ![](https://skillicons.dev/icons?i=ts,react,nextjs,vue,vite,tailwind,threejs,flutter,electron&theme=dark) |
+| **Backend** | ![](https://skillicons.dev/icons?i=python,fastapi,rust,go,cs,dotnet,cpp,express&theme=dark) |
+| **AI / Data** | ![](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,kafka,grafana&theme=dark) |
+| **Infra** | ![](https://skillicons.dev/icons?i=docker,kubernetes,terraform,postgres,mongodb,redis,supabase,linux,githubactions,nginx&theme=dark) |
+| **Security** | ![](https://skillicons.dev/icons?i=kali&theme=dark) ![Burp](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![x64dbg](https://img.shields.io/badge/-x64dbg-4B4B4B?style=flat-square) |
+| **Hardware** | ![](https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark) ![Vivado](https://img.shields.io/badge/-Vivado-E01F27?style=flat-square&logo=xilinx&logoColor=white) |
 
+<details>
+<summary>Tools & creative suite</summary>
 <br/>
 
-<a href="https://github.com/RayanZiani">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RayanZiani&count_private=true&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=aaaaaa&icon_color=6001D2" alt="GitHub Stats"/>
-</a>
-<a href="https://github.com/RayanZiani">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayanZiani&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=aaaaaa" alt="Top Languages"/>
-</a>
+![](https://skillicons.dev/icons?i=vscode,rider,clion,pycharm,androidstudio,figma,blender,ae,pr,ps,ai&theme=dark)
 
-<br/>
-
-<a href="https://github.com/RayanZiani">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RayanZiani&theme=transparent&hide_border=true&ring=6001D2&fire=6001D2&currStreakLabel=ffffff&sideLabels=aaaaaa&dates=666666" alt="Streak Stats"/>
-</a>
+</details>
 
 </div>
 
 ---
 
+## Stats
+
 <div align="center">
 
-*Master's · AI & Full-Stack Development · 7+ years coding*
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RayanZiani&count_private=true&show_icons=true&theme=transparent&hide_border=true&title_color=A855F7&text_color=aaaaaa&icon_color=6001D2" alt="Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayanZiani&layout=compact&theme=transparent&hide_border=true&title_color=A855F7&text_color=aaaaaa" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=RayanZiani&theme=transparent&hide_border=true&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=aaaaaa&dates=666666" alt="Streak"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RayanZiani&theme=transparent&hide_border=true" alt="Summary"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=12,20,24&section=footer" width="100%" alt=""/>
