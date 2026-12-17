@@ -37,13 +37,13 @@ Microservices · advanced data scraping
 </td>
 <td width="33%" valign="top">
 
-### PeerStars
+### Argus Sentry
 
-Peer-to-peer review exchange marketplace with a token economy.
+Portable drone detection combining RF, acoustic and Remote ID sensing.
 
-![](https://skillicons.dev/icons?i=react,nodejs&theme=dark)
+![ESP32-S3](https://img.shields.io/badge/-ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white) ![bladeRF](https://img.shields.io/badge/-bladeRF-2B2B2B?style=flat-square) ![Mic array](https://img.shields.io/badge/-3--mic%20array-6001D2?style=flat-square)
 
-Tokenomics · spread-based pricing
+RF direction finding for precise azimuth · acoustic detection for autonomous & fibre-optic drones · Remote ID decoding
 
 </td>
 <td width="33%" valign="top">
